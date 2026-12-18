@@ -26,11 +26,8 @@ public class Task implements Comparable<Task> {
     }
 
     public int compareTo(Task other){
-        if(this.priority> other.priority){
+        if(this.priority!=other.priority){
             return this.priority - other.priority;
-        }
-        if(this.priority< other.priority){
-            return other.priority - this.priority;
         }
         return this.deadline.compareTo(other.deadline);
     }
