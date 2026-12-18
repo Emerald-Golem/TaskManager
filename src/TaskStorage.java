@@ -51,7 +51,7 @@ public class TaskStorage {
         }
     }
 
-    public String toSting(){
+    public String toString(){
         String s = "";
         for(int i = 0; i<taskList.size(); i++){
             s+=taskList.get(i) + "\n\n";
