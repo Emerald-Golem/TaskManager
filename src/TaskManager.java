@@ -16,7 +16,7 @@ public class TaskManager {
             System.out.println("3. Extend the due date of an item");
             System.out.println("4. Move the due date of an item up");
             System.out.println("5. Remove an item");
-            System.out.println("6. if showAll");
+            System.out.println("6. Switch between showing all items or only showing 1 item");
             int i = s.nextInt();
             if(i==1){
                 System.out.println("Please input the description of the new item: ");
@@ -58,11 +58,7 @@ public class TaskManager {
                 t.removeTask(index);
             }
             if(i==6){
-                if(showAll){
-                    showAll=false;
-                }else{
-                    showAll=true;
-                }
+                showAll=!showAll;
             }
         }
     }
